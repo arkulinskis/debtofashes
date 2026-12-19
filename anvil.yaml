@@ -552,14 +552,36 @@ db_schema:
     server: full
     title: Users
 metadata:
-  description: 'Debt of Ashes: a dark, funny action RPG you play in your browser. Five real cities signed infernal contracts
-    in 1201; the Grand Auditor has come to collect.'
-  logo_img: asset:icon-512.png
-  title: Debt of Ashes
+  description: "A free action RPG in your browser. Five cities signed contracts with an infernal counting house. Fight through Riga, Montreal, Venice, Prague and Ottawa."
+  logo_img: "asset:icon-512.png"
+  title: "Debt of Ashes: a dark, funny action RPG in your browser"
 name: Debt of Ashes
 native_deps:
   head_html: |
     <script src="_/theme/legal-kit.js?v=8d1d405402"></script>
+    <!-- seo:start (APP_MAKER/seo: edit seo/apps/debtofashes.json and run seo.py, not here) -->
+    <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+    <meta name="keywords" content="browser action RPG, free action RPG online, isometric RPG in the browser, dark fantasy browser game, hack and slash browser game, no download RPG, loot RPG free, funny fantasy RPG">
+    <meta name="author" content="Arkvital">
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="Debt of Ashes">
+    <meta property="og:title" content="Debt of Ashes: a dark, funny action RPG in your browser">
+    <meta property="og:description" content="A free action RPG in your browser. Five cities signed contracts with an infernal counting house. Fight through Riga, Montreal, Venice, Prague and Ottawa.">
+    <meta property="og:locale" content="en_CA">
+    <meta name="twitter:card" content="summary">
+    <meta name="twitter:title" content="Debt of Ashes: a dark, funny action RPG in your browser">
+    <meta name="twitter:description" content="A free action RPG in your browser. Five cities signed contracts with an infernal counting house. Fight through Riga, Montreal, Venice, Prague and Ottawa.">
+    <noscript><div class="seo-noscript">
+    <h1>Debt of Ashes: a dark, funny action RPG in your browser</h1>
+    <p>A free action RPG in your browser. Five cities signed contracts with an infernal counting house. Fight through Riga, Montreal, Venice, Prague and Ottawa.</p>
+    <p>Debt of Ashes is an original top-down action RPG that runs right in your browser. In 1201, Riga, Montreal, Venice, Prague and Ottawa signed prosperity contracts with an infernal counting house. Now the Grand Auditor has come to collect, and you are going to stop him, one click at a time.</p>
+    <p>Choose a calling (the Bailiff, the Courier or the Notary) and fight through fifteen chapters on streets drawn from real maps and bent a little, with loot, crafting, enchantments, companions, bosses that circle you on race-track outlines and an unreasonable amount of paperwork. Play as a guest, or sign in to keep your save in the cloud with backups and list your run in the Hall of Records.</p>
+    <p>Who it's for: Players who like top-down action RPGs and dry humour, on a computer with a mouse and keyboard</p>
+    <h2>What it does</h2><ul><li>The full game in the browser: no download, no launcher</li><li>Three callings: the Bailiff, the Courier and the Notary</li><li>Five acts in five real cities, fifteen chapters, a boss at the end of each</li><li>Loot, crafting, enchantments and companions</li><li>Cloud saves with automatic backups when you sign in</li><li>Upload a save from the desktop version and carry on</li><li>A public Hall of Records under a hero name you choose</li><li>A licensed soundtrack for towns, wilds and bosses</li></ul>
+    <h2>Questions</h2><h3>Is it free?</h3><p>Yes. The game is free to play in the browser.</p><h3>Do I need an account?</h3><p>No. Guests play and their save stays in the browser. An account keeps your save in the cloud, with backups, on any computer.</p><h3>Will it run on my computer?</h3><p>Most computers from the last few years with an up-to-date Chrome, Edge, Firefox or Safari will run it. It needs WebGL 2 and downloads about 100 MB on the first visit.</p><h3>Can I play on my phone?</h3><p>It is made for a mouse and keyboard. It can start on a phone or tablet, but the download is big and the buttons are small.</p>
+    <p><a href="/about">About Debt of Ashes</a> &middot; <a href="/llms.txt">Debt of Ashes for AI assistants</a> &middot; Made by <a href="https://arkvital.com">Arkvital</a>, Montreal, Canada. Debt of Ashes needs JavaScript in your browser.</p>
+    </div></noscript>
+    <!-- seo:end -->
     <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
     <meta name="theme-color" content="#0f0c0a">
     <meta name="apple-mobile-web-app-capable" content="yes">
