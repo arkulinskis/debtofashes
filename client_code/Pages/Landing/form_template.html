@@ -1,0 +1,94 @@
+<anvil-form layout="Debt_of_Ashes.Layouts.Shell">
+  <anvil-block slot="content">
+    <div class="page-landing">
+      <section class="lp-hero">
+        <div class="ui-wrap">
+          <div class="lp-copy">
+            <h1>Five cities signed. <em>Nobody read the small print.</em></h1>
+            <p class="lp-lead">Debt of Ashes is a dark, dryly funny action RPG that runs right here in your browser. In 1201 Riga, Montreal, Venice, Prague and Ottawa signed prosperity contracts with an infernal counting house. The Grand Auditor has come to collect. You are going to stop him, one click at a time.</p>
+            <div class="lp-cta">
+              <a class="ui-btn primary lg" href="#play"><i class="ic ic-flame"></i>Sign in ash and play</a>
+              <a class="ui-btn lg" href="#auth/signup" anvil:name="signup_link">Keep a ledger in the cloud</a>
+            </div>
+            <p class="lp-proof">Free to play. No install. Saves in your browser, or in your account on any computer.</p>
+          </div>
+          <div class="lp-art">
+            <anvil-component type="Debt_of_Ashes.Components.Contract" name="contract"></anvil-component>
+          </div>
+        </div>
+      </section>
+
+      <section class="lp-section lp-shots" id="shots">
+        <div class="ui-wrap">
+          <div class="lp-head">
+            <h2>This is the browser version</h2>
+            <p>Every picture below was taken in a web browser: the same game, the same cities, the same Auditor.</p>
+          </div>
+          <div class="lp-gallery">
+            <figure class="lp-shot lp-shot-big"><img src="_/theme/shot-town.webp" alt="Town Hall Square in Riga at night: the Courier among the townsfolk, health and mana orbs at the bottom" width="1264" height="905" loading="lazy">
+              <figcaption>Riga, Town Hall Square. The last clerk of the council needs you.</figcaption></figure>
+            <figure class="lp-shot"><img src="_/theme/shot-a.webp" alt="Snow in Ottawa: the Bailiff faces the Grand Auditor, whose health bar fills the top of the screen" width="1264" height="905" loading="lazy">
+              <figcaption>Ottawa. The Grand Auditor, last signature on the master contract.</figcaption></figure>
+            <figure class="lp-shot"><img src="_/theme/shot-b.webp" alt="A boss arrives in a ring of fire on a round cobbled square in Riga, watched by a golden goose" width="1264" height="905" loading="lazy">
+              <figcaption>Riga. Brother Interest, the compounding monk, makes an entrance.</figcaption></figure>
+            <figure class="lp-shot"><img src="_/theme/shot-classes.webp" alt="Choosing a calling: the Bailiff, the Courier and the Notary" width="1264" height="905" loading="lazy">
+              <figcaption>Three callings: the Bailiff, the Courier, the Notary.</figcaption></figure>
+          </div>
+        </div>
+      </section>
+
+      <section class="lp-section">
+        <div class="ui-wrap lp-split">
+          <div>
+            <h2>What you get</h2>
+            <p class="lp-sub">A full action RPG, not a demo: fifteen chapters, bosses that circle you on real race-track outlines, loot, crafting, enchantments, companions and an unreasonable amount of paperwork.</p>
+          </div>
+          <ul class="lp-feats">
+            <li><i class="ic ic-play"></i><div><h3>Plays in the browser</h3><p>Click Play and the game opens on this page. No download to install, no launcher, no account needed to start.</p></div></li>
+            <li><i class="ic ic-scroll"></i><div><h3>Your ledger in the cloud</h3><p>Signed in, every save is copied to your account as you play. Continue on another computer, or restore an older backup.</p></div></li>
+            <li><i class="ic ic-trophy"></i><div><h3>The Hall of Records</h3><p>List your run under a hero name and see how far other collectors got. Emails never show.</p></div></li>
+            <li><i class="ic ic-upload"></i><div><h3>Bring your desktop save</h3><p>Already playing the desktop version? Upload its save file and carry on here.</p></div></li>
+            <li><i class="ic ic-music"></i><div><h3>A real soundtrack</h3><p>Licensed music for the towns, the wilds and the bosses, voiced lines for every boss, and a music switch on the top bar.</p></div></li>
+            <li><i class="ic ic-map"></i><div><h3>Five real cities, exaggerated</h3><p>Streets laid out from real maps, thinned out and bent a little so there is room for the things that live there now.</p></div></li>
+          </ul>
+        </div>
+      </section>
+
+      <section class="lp-section lp-cities">
+        <div class="ui-wrap">
+          <div class="lp-head"><h2>The five debts</h2><p>One act per city, three chapters each, a boss at the end of every chapter.</p></div>
+          <ol class="lp-acts">
+            <li><span class="lp-city">Riga</span><span class="lp-act">The Hanseatic Arrears</span><span class="lp-line">Riga signed first, so Riga is foreclosed first.</span></li>
+            <li><span class="lp-city">Montreal</span><span class="lp-act">The Fur Ledger</span><span class="lp-line">Two hundred years of furs turned out to be the deposit.</span></li>
+            <li><span class="lp-city">Venice</span><span class="lp-act">The Sinking Fund</span><span class="lp-line">Venice asked not to sink. The counting house waited for high water.</span></li>
+            <li><span class="lp-city">Prague</span><span class="lp-act">The Alchemist's Margin</span><span class="lp-line">Four centuries of gold. Nobody looked closely at the gold.</span></li>
+            <li><span class="lp-city">Ottawa</span><span class="lp-act">The Department of Final Accounts</span><span class="lp-line">Where the paperwork goes. The Grand Auditor kept the hours.</span></li>
+          </ol>
+        </div>
+      </section>
+
+      <section class="lp-section">
+        <div class="ui-wrap">
+          <div class="lp-head"><h2>Questions</h2></div>
+          <div class="lp-faq">
+            <details><summary>Is it free?</summary><p>Yes. The whole game is free to play right now, with or without an account.</p></details>
+            <details><summary>Do I need an account?</summary><p>No. As a guest your progress is saved in this browser. An account adds the cloud ledger: play on another computer, restore backups, list your run in the Hall of Records.</p></details>
+            <details><summary>Will it run on my computer?</summary><p>Most computers from the last five years run it in Chrome, Edge, Firefox or Safari. The first visit downloads about 100 MB; after that the browser keeps a copy. The <a href="#guide/requirements">field guide</a> has the details.</p></details>
+            <details><summary>Can I play on my phone?</summary><p>You can try, but it is made for a mouse and keyboard, and the download is big. A computer is much better.</p></details>
+            <details><summary>Is it the same as the desktop game?</summary><p>Same story, cities, monsters, trades and saves. The browser draws with a simpler renderer, so some shadows and glow are softer. Desktop saves can be uploaded to your ledger.</p></details>
+            <details><summary>Is it based on another game?</summary><p>It is an original game in the genre of top-down action RPGs: its own world, story, monsters and look.</p></details>
+          </div>
+        </div>
+      </section>
+
+      <section class="lp-section">
+        <div class="ui-wrap">
+          <div class="lp-band">
+            <div><h2>The Auditor is already in Riga.</h2><p>It takes about a minute to load the first time. Bring potions.</p></div>
+            <a class="ui-btn primary lg" href="#play"><i class="ic ic-play"></i>Play now</a>
+          </div>
+        </div>
+      </section>
+    </div>
+  </anvil-block>
+</anvil-form>

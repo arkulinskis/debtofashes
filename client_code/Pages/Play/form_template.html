@@ -1,0 +1,41 @@
+<anvil-form layout="Debt_of_Ashes.Layouts.Shell">
+  <anvil-block slot="content">
+    <div class="pl" anvil:name="stage">
+      <canvas class="pl-canvas" id="doa-canvas" anvil:name="canvas" tabindex="0" aria-label="Debt of Ashes, the game"></canvas>
+
+      <div class="pl-top" anvil:name="hud">
+        <anvil-component type="Button" name="leave_button" prop:text="Leave" prop:tooltip="Back to the site (your game is saved first)" prop:role='["btn", "btn-sm", "pl-chip", "ic-back"]'></anvil-component>
+        <anvil-component type="Label" name="cloud_label" prop:role='["pl-cloud"]'></anvil-component>
+        <span class="ui-spacer"></span>
+        <anvil-component type="Button" name="music_button" prop:text="Music on" prop:role='["btn", "btn-sm", "pl-chip", "ic-music"]'></anvil-component>
+        <anvil-component type="Button" name="full_button" prop:text="Full screen" prop:role='["btn", "btn-sm", "pl-chip", "ic-maximize"]'></anvil-component>
+      </div>
+
+      <div class="pl-cover" anvil:name="cover">
+        <div class="pl-sheet">
+          <img src="_/theme/icon.svg" alt="" width="64" height="64" class="pl-seal">
+          <h1>Debt of Ashes</h1>
+          <anvil-component type="Label" name="status_label" prop:text="Opening the ledger..." prop:role='["pl-status"]'></anvil-component>
+          <div class="pl-progress" anvil:name="progress_box" role="progressbar" aria-label="Download" aria-valuemin="0" aria-valuemax="100"><i anvil:name="progress_fill"></i></div>
+
+          <div class="pl-device" anvil:name="device_box">
+            <p>Debt of Ashes is made for a computer with a mouse and keyboard. On a phone or tablet it is a big download (about 100 MB) and the buttons are small.</p>
+            <anvil-component type="Button" name="anyway_button" prop:text="Play anyway" prop:role='["btn", "btn-primary", "ic-play"]'></anvil-component>
+          </div>
+
+          <div class="pl-error" anvil:name="error_box">
+            <anvil-component type="Label" name="error_label" prop:role='["msg-error"]'></anvil-component>
+            <div class="ui-row">
+              <anvil-component type="Button" name="retry_button" prop:text="Try again" prop:role='["btn", "btn-primary", "ic-refresh"]'></anvil-component>
+              <a class="ui-btn" href="#guide/requirements">What the game needs</a>
+            </div>
+          </div>
+
+          <p class="pl-note">The first visit downloads about 100 MB. After that your browser keeps a copy, so it opens faster.</p>
+          <p class="pl-note" anvil:name="guest_note">You are playing as a guest: your progress stays in this browser. <a href="#auth/signup">Create an account</a> to keep your ledger in the cloud and continue on any computer.</p>
+          <p class="pl-keys"><span><b>Left click</b> move, attack, talk</span> <span><b>Right click</b> or <b>1-6</b> skills</span> <span><b>Q / E</b> potions</span> <span><b>T</b> town portal</span> <span><b>I C K J M</b> screens</span></p>
+        </div>
+      </div>
+    </div>
+  </anvil-block>
+</anvil-form>

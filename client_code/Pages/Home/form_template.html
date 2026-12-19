@@ -1,0 +1,84 @@
+<anvil-form layout="Debt_of_Ashes.Layouts.Shell">
+  <anvil-block slot="content">
+    <div class="ui-wrap lg-page">
+      <div class="ui-page-head">
+        <div>
+          <anvil-component type="Label" name="title" prop:text="Your ledger" prop:role='["page-title"]'></anvil-component>
+          <p class="muted">Your run, kept in the cloud. Every save the game makes while you are signed in is copied here.</p>
+        </div>
+      </div>
+
+      <div class="lg-grid">
+        <div class="lg-main">
+          <section class="lg-run" anvil:name="run_card">
+            <img class="lg-portrait" anvil:name="portrait" src="_/theme/th-hero-courier.webp" alt="" width="128" height="128">
+            <div class="lg-run-main">
+              <anvil-component type="Label" name="run_cls" prop:role='["lg-cls"]'></anvil-component>
+              <anvil-component type="Label" name="run_where" prop:role='["lg-where"]'></anvil-component>
+              <dl class="lg-facts">
+                <div><dt>Level</dt><dd><anvil-component type="Label" name="f_level" prop:role='["lg-num"]'></anvil-component></dd></div>
+                <div><dt>Debts settled</dt><dd><anvil-component type="Label" name="f_kills" prop:role='["lg-num"]'></anvil-component></dd></div>
+                <div><dt>Gold</dt><dd><anvil-component type="Label" name="f_gold" prop:role='["lg-num"]'></anvil-component></dd></div>
+                <div><dt>Played</dt><dd><anvil-component type="Label" name="f_time" prop:role='["lg-num"]'></anvil-component></dd></div>
+              </dl>
+              <anvil-component type="Label" name="run_saved" prop:role='["fine-print"]'></anvil-component>
+              <div class="ui-row lg-actions">
+                <a class="ui-btn primary lg" href="#play"><i class="ic ic-play"></i>Continue the run</a>
+                <anvil-component type="Button" name="download_button" prop:text="Download save" prop:role='["btn", "ic-download"]'></anvil-component>
+              </div>
+            </div>
+          </section>
+
+          <section class="lg-run lg-empty" anvil:name="empty_card">
+            <img class="lg-portrait" src="_/theme/th-grand-auditor.webp" alt="" width="128" height="128">
+            <div class="lg-run-main">
+              <h2>No run in your ledger yet</h2>
+              <p class="muted">Play while you are signed in and your progress is copied here as you go. Then you can continue on any computer, restore an older save and list your run in the Hall of Records.</p>
+              <div class="ui-row lg-actions">
+                <a class="ui-btn primary lg" href="#play"><i class="ic ic-play"></i>Start playing</a>
+              </div>
+            </div>
+          </section>
+
+          <section class="lg-backups">
+            <div class="ui-row between">
+              <h2>Backups</h2>
+              <anvil-component type="Label" name="backup_count" prop:role='["fine-print"]'></anvil-component>
+            </div>
+            <p class="muted small">A backup is kept when you reach a new act, every ten levels, every half hour of play, and before any restore or upload. Restoring one makes it your cloud save: the next time you press Play, the game starts from it.</p>
+            <anvil-component type="RepeatingPanel" name="backups_panel" prop:item_template="Debt_of_Ashes.Items.BackupRow" prop:role='["lg-list"]'></anvil-component>
+            <div class="ui-empty" anvil:name="no_backups">
+              <i class="ic ic-scroll"></i>
+              <h3>No backups yet</h3>
+              <p>They appear here once you have played while signed in.</p>
+            </div>
+          </section>
+        </div>
+
+        <aside class="lg-side">
+          <section class="ui-card lg-box">
+            <h2>Hall of Records</h2>
+            <p class="muted small">List your run under a hero name. Other players see the name, class, level and how far you got, never your email.</p>
+            <anvil-component type="CheckBox" name="listed_box" prop:text="List my run in the Hall"></anvil-component>
+            <label class="ui-field lg-name"><span>Hero name</span>
+              <anvil-component type="TextBox" name="name_box" prop:placeholder="Ilze, Last Clerk Standing"></anvil-component>
+            </label>
+            <anvil-component type="Button" name="listing_button" prop:text="Save listing" prop:role='["btn", "btn-sm", "ic-trophy"]'></anvil-component>
+          </section>
+
+          <section class="ui-card lg-box">
+            <h2>Bring a save</h2>
+            <p class="muted small">Played the desktop version? Upload its <b>save.json</b> (on Windows it is in %APPDATA%\DebtOfAshes2). Your current cloud save is backed up first.</p>
+            <anvil-component type="FileLoader" name="import_loader" prop:text="Upload a save file" prop:file_types=".json,application/json" prop:role='["btn", "btn-sm"]'></anvil-component>
+          </section>
+
+          <section class="ui-card lg-box lg-danger" anvil:name="danger_box">
+            <h2>Start over</h2>
+            <p class="muted small">Deletes the cloud save and every backup. The copy in this browser stays until you start a new game in it.</p>
+            <anvil-component type="Button" name="delete_button" prop:text="Delete my cloud save" prop:role='["btn", "btn-danger", "btn-sm", "ic-trash"]'></anvil-component>
+          </section>
+        </aside>
+      </div>
+    </div>
+  </anvil-block>
+</anvil-form>

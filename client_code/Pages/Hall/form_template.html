@@ -1,0 +1,21 @@
+<anvil-form layout="Debt_of_Ashes.Layouts.Shell">
+  <anvil-block slot="content">
+    <div class="ui-wrap hl-page">
+      <div class="hl-head">
+        <anvil-component type="Label" name="title" prop:text="Hall of Records" prop:role='["page-title"]'></anvil-component>
+        <p class="hl-lead">The furthest runs, filed by the counting house. Finished runs first, then by act, then by level. Only players who chose to be listed appear here, under the hero name they picked.</p>
+        <anvil-component type="Label" name="summary" prop:role='["fine-print"]'></anvil-component>
+      </div>
+      <anvil-component type="RepeatingPanel" name="hall_panel" prop:item_template="Debt_of_Ashes.Items.HallRow" prop:role='["hl-list"]'></anvil-component>
+      <div class="ui-empty" anvil:name="empty">
+        <i class="ic ic-trophy"></i>
+        <h2>The Hall is empty</h2>
+        <p>No runs are listed yet. Sign in, play, and list yours from your ledger.</p>
+      </div>
+      <div class="hl-foot">
+        <p class="muted" anvil:name="guest_line">Want your run on this page? <a href="#auth/signup">Create an account</a>, play while signed in, then tick "List my run in the Hall" in your ledger.</p>
+        <p class="muted" anvil:name="member_line">To list or rename your run, open <a href="#home">your ledger</a>.</p>
+      </div>
+    </div>
+  </anvil-block>
+</anvil-form>

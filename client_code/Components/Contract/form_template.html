@@ -1,0 +1,37 @@
+---
+custom_component: true
+properties:
+  - name: burn
+    type: boolean
+    default_value: true
+    description: Play the edges-burning entrance when the page opens (the landing's one authored moment)
+toolbox_item:
+  title: Contract
+  group: Debt of Ashes
+help_text: |
+  The Deed of Prosperity of 1201, drawn in HTML and CSS: parchment, clauses, five city signatures and the wax seal.
+  On the landing its edges char in once (reduced motion: a plain fade). Nothing loads from outside.
+---
+<div aria-hidden="true">
+<div class="ct" anvil:name="root">
+  <div class="ct-ember"></div>
+  <div class="ct-paper">
+    <p class="ct-title">Deed of Prosperity</p>
+    <p class="ct-year">made and sealed in the year 1201</p>
+    <p class="ct-rule"></p>
+    <ol class="ct-clauses">
+      <li>The Undersigned Cities shall prosper, in the ordinary way, for a period not exceeding eternity.</li>
+      <li>In consideration the Counting House receives one (1) city, to be collected at its convenience.</li>
+      <li>Interest accrues on hope, plans, harbours, furs, gold, high water and paperwork.</li>
+      <li>Nobody reads clause four.</li>
+    </ol>
+    <div class="ct-signs">
+      <span>Riga</span><span>Montreal</span><span>Venice</span><span>Prague</span><span>Ottawa</span>
+    </div>
+    <div class="ct-foot">
+      <span class="ct-auditor">The Grand Auditor, collecting</span>
+      <img class="ct-seal" src="_/theme/icon.svg" alt="" width="68" height="68">
+    </div>
+  </div>
+</div>
+</div>
